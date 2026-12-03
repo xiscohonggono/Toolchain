@@ -13,7 +13,12 @@ jq = "1.8.2"
 "npm:@colbymchenry/codegraph" = "1.6.4"
 "npm:ctx7" = "0.13.1"
 "npm:firecrawl-cli" = "1.26.22"
+"npm:chrome-devtools-mcp" = "1.14.0"
 
 "pipx:graphifyy" = "0.9.100"
 
 "github:Gentleman-Programming/engram" = "3.7.2"
+
+[env]
+# firecrawl-cli >=1.27 self-updates global installs, bypassing the pins above.
+FIRECRAWL_NO_AUTO_UPDATE = "1"
