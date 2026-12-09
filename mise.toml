@@ -13,7 +13,7 @@ jq = "1.8.2"
 "npm:@colbymchenry/codegraph" = "1.6.4"
 "npm:ctx7" = "0.13.1"
 "npm:firecrawl-cli" = "1.30.0"
-"npm:chrome-devtools-mcp" = "1.14.0"
+"npm:chrome-devtools-mcp" = "1.15.0"
 
 "pipx:graphifyy" = "0.9.127"
 
