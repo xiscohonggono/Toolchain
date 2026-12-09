@@ -59,9 +59,6 @@ aube = { path = ".mise/locks/npm-colbymchenry-codegraph/1.6.4", digest = "sha256
 backend = "npm:@colbymchenry/codegraph"
 specifiers = ["1.6.4"]
 
-[tools."npm:@colbymchenry/codegraph".provenance]
-repository = "github.com/colbymchenry/codegraph"
-
 [[tools."npm:@google/gemini-cli"]]
 version = "0.70.0"
 aube = { path = ".mise/locks/npm-google-gemini-cli/0.70.0", digest = "sha256:0978eb3c6cc273ff3d9a8e99caed0a27e5382951cac10688fc4b40a3ab3d8cc8" }
@@ -74,17 +71,11 @@ aube = { path = ".mise/locks/npm-playwright-cli/0.1.25", digest = "sha256:e6dbfd
 backend = "npm:@playwright/cli"
 specifiers = ["0.1.25"]
 
-[tools."npm:@playwright/cli".provenance]
-repository = "github.com/microsoft/playwright-cli"
-
 [[tools."npm:chrome-devtools-mcp"]]
 version = "1.14.0"
 aube = { path = ".mise/locks/npm-chrome-devtools-mcp/1.14.0", digest = "sha256:fb573dbdd2e6f2d5c3c7b05b796317f48ef8375a9ba2f7c7bc1b1bd5a2c8e54d" }
 backend = "npm:chrome-devtools-mcp"
 specifiers = ["1.14.0"]
-
-[tools."npm:chrome-devtools-mcp".provenance]
-repository = "github.com/ChromeDevTools/chrome-devtools-mcp"
 
 [[tools."npm:ctx7"]]
 version = "0.13.1"
@@ -97,9 +88,6 @@ version = "1.30.0"
 aube = { path = ".mise/locks/npm-firecrawl-cli/1.30.0", digest = "sha256:47129b6e00c5785f16009b416ba4c14e6913106fdd404a34e605b3cd43c0bd87" }
 backend = "npm:firecrawl-cli"
 specifiers = ["1.30.0"]
-
-[tools."npm:firecrawl-cli".provenance]
-repository = "github.com/firecrawl/cli"
 
 [[tools.osv-scanner]]
 version = "2.7.1"
@@ -116,15 +104,16 @@ url_api = "https://api.github.com/repos/google/osv-scanner/releases/assets/72616
 version = "0.9.127"
 backend = "pipx:graphifyy"
 specifiers = ["0.9.127"]
+uv = { path = ".mise/locks/pipx-graphifyy/0.9.127", digest = "sha256:9faffd15abe7ef01eecaf4efcb3aa47caec067888071eadfc8557d716036256d" }
 
 [[tools.python]]
-version = "3.15.2"
+version = "3.14.10"
 backend = "core:python"
-specifiers = ["3.15.2"]
+specifiers = ["3.14.10"]
 
 [tools.python."platforms.linux-x64"]
-checksum = "sha256:45b4e4173efa8ffffa57af181517e4d62fed031c26e6dcff7962b356a0e34e21"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:5fb0ad8fb10728de5e0edc7d70b816263cbeed6760cea9d0bcd9846fd2039589"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.14.10+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [[tools.uv]]
