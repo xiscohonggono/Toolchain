@@ -7,6 +7,7 @@ go = "1.26.8"
 uv = "0.13.13"
 gh = "2.102.0"
 jq = "1.8.2"
+osv-scanner = "2.7.1"
 
 "npm:@google/gemini-cli" = "0.70.0"
 "npm:@playwright/cli" = "0.1.25"
@@ -22,3 +23,6 @@ jq = "1.8.2"
 [env]
 # firecrawl-cli >=1.27 self-updates global installs, bypassing the pins above.
 FIRECRAWL_NO_AUTO_UPDATE = "1"
+# Registry packages must not run install scripts. Checked against every npm:
+# tool; gemini-cli's optional node-pty and keytar native hooks are skipped.
+NPM_CONFIG_IGNORE_SCRIPTS = "true"

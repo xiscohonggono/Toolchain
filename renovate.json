@@ -7,6 +7,12 @@
   "minimumReleaseAge": "3 days",
   "packageRules": [
     {
+      "description": "npm: and pipx: tools run install scripts from the registry, so they wait a week",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["/^npm:/", "/^pipx:/"],
+      "minimumReleaseAge": "7 days"
+    },
+    {
       "description": "Majors wait a week and need a tick on the Dependency Dashboard before a PR opens",
       "matchUpdateTypes": ["major"],
       "minimumReleaseAge": "7 days",
