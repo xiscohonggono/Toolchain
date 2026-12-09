@@ -15,7 +15,7 @@ jq = "1.8.2"
 "npm:firecrawl-cli" = "1.26.22"
 "npm:chrome-devtools-mcp" = "1.14.0"
 
-"pipx:graphifyy" = "0.9.100"
+"pipx:graphifyy" = "0.9.127"
 
 "github:Gentleman-Programming/engram" = "3.7.2"
 
