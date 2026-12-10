@@ -7,6 +7,18 @@
   "minimumReleaseAge": "3 days",
   "packageRules": [
     {
+      "description": "Python is held below 3.15 until pipx:graphifyy supports Python 3.15 (it requires <3.15)",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["python"],
+      "allowedVersions": "<3.15"
+    },
+    {
+      "description": "npm: and pipx: tools run install scripts from the registry, so they wait a week",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["/^npm:/", "/^pipx:/"],
+      "minimumReleaseAge": "7 days"
+    },
+    {
       "description": "Majors wait a week and need a tick on the Dependency Dashboard before a PR opens",
       "matchUpdateTypes": ["major"],
       "minimumReleaseAge": "7 days",
