@@ -8,7 +8,7 @@ uv = "0.13.13"
 gh = "2.102.0"
 jq = "1.8.2"
 
-"npm:@google/gemini-cli" = "0.70.0"
+"npm:@google/gemini-cli" = "0.72.0"
 "npm:@playwright/cli" = "0.1.25"
 "npm:@colbymchenry/codegraph" = "1.6.7"
 "npm:ctx7" = "0.13.1"
