@@ -29,4 +29,4 @@ jobs:
           node --version; python --version; go version; uv --version; gh --version; jq --version
           gemini --version; playwright-cli --version; codegraph --version; ctx7 --version
           firecrawl --version; chrome-devtools-mcp --version; graphify --help >/dev/null
-          engram version; otelcol-contrib --version
+          engram version
