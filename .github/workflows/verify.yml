@@ -1,0 +1,32 @@
+name: verify
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: install
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        with:
+          install: true
+          cache: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NPM_CONFIG_IGNORE_SCRIPTS: "true"
+      - run: mise doctor
+      - name: Smoke-test pinned tools
+        run: |
+          set -euo pipefail
+          node --version; python --version; go version; uv --version; gh --version; jq --version
+          gemini --version; playwright-cli --version; codegraph --version; ctx7 --version
+          firecrawl --version; chrome-devtools-mcp --version; graphify --help >/dev/null
+          engram version
