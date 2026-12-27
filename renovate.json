@@ -3,13 +3,16 @@
   "extends": ["config:recommended"],
   "dependencyDashboard": true,
   "labels": ["toolchain"],
-  "automerge": false,
+  "automerge": true,
+  "automergeType": "pr",
+  "automergeStrategy": "squash",
   "minimumReleaseAge": "3 days",
   "packageRules": [
     {
       "description": "Majors wait a week and need a tick on the Dependency Dashboard before a PR opens",
       "matchUpdateTypes": ["major"],
       "minimumReleaseAge": "7 days",
+      "automerge": false,
       "dependencyDashboardApproval": true
     }
   ],
