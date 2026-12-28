@@ -2,7 +2,7 @@
 # version has been out long enough; apply merged changes with `mise install`.
 [tools]
 node = "26.15.1"
-python = "3.15.2"
+python = "3.15.3"
 go = "1.27.5"
 uv = "0.14.0"
 gh = "2.107.0"
