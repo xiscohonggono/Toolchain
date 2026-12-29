@@ -17,7 +17,7 @@ jq = "1.8.2"
 
 "pipx:graphifyy" = "0.9.133"
 
-"github:Gentleman-Programming/engram" = "3.7.2"
+"github:Gentleman-Programming/engram" = "3.9.0"
 "github:open-telemetry/opentelemetry-collector-releases" = { version = "0.167.0", asset_pattern = "otelcol-contrib_*_linux_amd64.tar.gz" }
 
 [env]
