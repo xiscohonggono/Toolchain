@@ -11,7 +11,7 @@ jq = "1.8.2"
 "npm:@google/gemini-cli" = "0.74.1"
 "npm:@playwright/cli" = "0.1.27"
 "npm:@colbymchenry/codegraph" = "1.6.7"
-"npm:ctx7" = "0.13.8"
+"npm:ctx7" = "0.13.9"
 "npm:firecrawl-cli" = "1.30.0"
 "npm:chrome-devtools-mcp" = "1.17.0"
 
